@@ -2,6 +2,7 @@
 outputs/
 outputs_augmentation_benchmark/
 outputs_ceiling_strategies/
+outputs_explainability/
 outputs_mlp_tuning*/
 outputs_mlp_round3*/
 __pycache__/
