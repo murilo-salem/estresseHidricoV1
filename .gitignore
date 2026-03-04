@@ -1,0 +1,7 @@
+.venv/
+outputs/
+outputs_augmentation_benchmark/
+outputs_mlp_tuning*/
+outputs_mlp_round3*/
+__pycache__/
+*.pyc
