@@ -140,7 +140,7 @@ def build_repeated_spatial_splits(
             test_mask = np.isin(groups, test_groups)
             test_idx = np.where(test_mask)[0]
             train_idx = np.where(~test_mask)[0]
-            if len(test_idx) == 0 or len(train_idx) == 0:
+            if len(test_idx) < 2 or len(train_idx) == 0:
                 continue
             split_specs.append(
                 {
